@@ -1,0 +1,13 @@
+.app-container {
+  width: 100%;
+  margin: auto;
+  display: flex;
+}
+
+.sidebar-app-container {
+  width: 25%;
+}
+
+.dashboard-app-container {
+  width: 75%;
+}

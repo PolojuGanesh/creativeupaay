@@ -1,0 +1,183 @@
+.dashboard {
+  flex: 1;
+  padding: 20px 24px;
+  background: #f9fafb;
+  margin: 0px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.dashboard-header h1 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.actions button {
+  margin-left: 10px;
+  padding: 6px 12px;
+  border: 1px solid #ddd;
+  background: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Task Board */
+.task-board {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.task-column {
+  background: #fdfdfd;
+  border-radius: 10px;
+  padding: 16px;
+  flex: 1;
+  min-width: 280px;
+}
+
+.task-column h3 {
+  font-size: 16px;
+  margin-bottom: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-card {
+  background: #fff;
+  padding: 14px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.task-card.low {
+  border-left: 4px solid orange;
+}
+
+.task-card.high {
+  border-left: 4px solid red;
+}
+
+.task-card.completed {
+  border-left: 4px solid green;
+}
+
+.task-card h4 {
+  margin-bottom: 6px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.priority {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: #f4f4f4;
+}
+
+.task-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  font-size: 13px;
+  color: #777;
+}
+
+.members span {
+  margin-right: 5px;
+}
+
+.meta span {
+  margin-left: 10px;
+}
+
+/* ===== Filter Bar ===== */
+.filter-bar {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+  padding: 0.8rem;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.filter-bar select {
+  padding: 0.5rem 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  outline: none;
+  background: #f9f9f9;
+  transition: border-color 0.2s;
+}
+
+.filter-bar select:hover {
+  border-color: #666;
+}
+
+/* ===== Add Task Form ===== */
+.add-task-form {
+  display: flex;
+  gap: 0.8rem;
+  margin: 1rem 0 2rem;
+  background: #ffffff;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.add-task-form input,
+.add-task-form select {
+  flex: 1;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  outline: none;
+  background: #fafafa;
+  transition: border-color 0.2s;
+}
+
+.add-task-form input:focus,
+.add-task-form select:focus {
+  border-color: #4a90e2;
+}
+
+.add-task-form button {
+  padding: 0.6rem 1rem;
+  background: #4a90e2;
+  color: white;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.add-task-form button:hover {
+  background: #357abd;
+}
+
+/* ===== Task Card meta styling ===== */
+.task-card .meta {
+  font-size: 0.8rem;
+  color: #555;
+  margin-top: 0.5rem;
+  display: flex;
+  gap: 1rem;
+}
+
+

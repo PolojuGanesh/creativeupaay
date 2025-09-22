@@ -1,0 +1,91 @@
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: #fff;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.left-part-navbar {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: bold;
+  margin-right: 24px;
+}
+
+.icon-input {
+  display: flex;
+  align-items: center;
+  background: #f4f4f4;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.icon-input input {
+  border: none;
+  outline: none;
+  background: transparent;
+  margin-left: 8px;
+}
+
+.right-part-navbar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.right-icons-container {
+  display: flex;
+  gap: 18px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile-name p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.profile-username {
+  font-weight: bold;
+}
+
+.profile-location {
+  color: gray;
+  font-size: 12px;
+}
+
+.profile-image img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* 📱 Responsiveness */
+@media (max-width: 768px) {
+  .icon-input {
+    display: none; /* hide search bar on tablets/phones */
+  }
+  .profile-name {
+    display: none; /* hide text, show only avatar */
+  }
+}
+
+@media (max-width: 480px) {
+  .right-icons-container {
+    gap: 10px;
+  }
+}
